@@ -29,7 +29,7 @@ void loop() {
   yValue = map(analogRead(YPIN), 0, 1024, 5, -5);
 
   analogWrite(RACKEN, 255);
-  analogWrite(KNIFEEN, 270);
+  analogWrite(KNIFEEN, 512);
 
   if (xValue >= tol) {
     digitalWrite(RACKPOS, HIGH);
